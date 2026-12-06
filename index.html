@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLUTCH.UA — твій шлях у кіберспорт CS2</title>
+  <meta name="description" content="CLUTCH.UA — навчальний лендинг про кіберспорт CS2: історія, ролі в команді, економіка раунду, українська сцена, поради новачкам і квіз.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="CLUTCH.UA — на початок">
+      <img src="img/logo.png" alt="" width="40" height="40">
+      <span>CLUTCH<b>.UA</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#about">Про гру</a>
+      <a href="#history">Історія</a>
+      <a href="#roles">Ролі</a>
+      <a href="#economy">Економіка</a>
+      <a href="#ukraine">Україна</a>
+      <a href="#start">Старт</a>
+      <a href="#quiz">Квіз</a>
+      <a href="#media">Медіа</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <svg class="hero__cross" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="60"/>
+      <line x1="100" y1="10" x2="100" y2="50"/><line x1="100" y1="150" x2="100" y2="190"/>
+      <line x1="10" y1="100" x2="50" y2="100"/><line x1="150" y1="100" x2="190" y2="100"/>
+    </svg>
+  </div>
+  <div class="container hero__inner">
+    <p class="eyebrow">Індивідуальний цифровий проєкт · «Від ідеї до реалізації»</p>
+    <h1 class="hero__title">Твій шлях у&nbsp;кіберспорт <span class="accent">CS2</span></h1>
+    <p class="hero__lead">Clutch — момент, коли один гравець виграє раунд проти кількох суперників. Цей сайт — путівник для тих, хто хоче зрозуміти Counter-Strike 2 як спорт: правила, ролі, економіку, історію та українських чемпіонів.</p>
+    <div class="hero__actions">
+      <a href="#start" class="btn btn--primary">Почати шлях</a>
+      <a href="#quiz" class="btn btn--ghost">Перевірити себе</a>
+    </div>
+    <ul class="stats">
+      <li><b class="counter" data-to="1999">0</b><span>рік появи Counter-Strike</span></li>
+      <li><b>5×5</b><span>гравців у матчі</span></li>
+      <li><b class="counter" data-to="24">0</b><span>раунди основного часу</span></li>
+      <li><b class="counter" data-to="2">0</b><span>перемоги NAVI на Major у 2021 та 2024</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="section__title"><span>01</span> Що таке CS2</h2>
+    <p class="section__lead">Counter-Strike 2 — командний тактичний шутер від Valve, що вийшов 27 вересня 2023 року на рушії Source 2. Дві команди по п’ятеро гравців виконують протилежні завдання.</p>
+    <div class="cards cards--3">
+      <article class="card reveal">
+        <div class="card__icon card__icon--orange">T</div>
+        <h3>Терористи</h3>
+        <p>Мета — закласти бомбу на одній із двох точок (A або B) і не дати її знешкодити, або знищити всю команду суперника.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon card__icon--cyan">CT</div>
+        <h3>Спецназ</h3>
+        <p>Мета — захистити точки, знешкодити закладену бомбу або протриматися до кінця раунду (1 хв 55 с).</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon">13</div>
+        <h3>Формат MR12</h3>
+        <p>Матч триває до 13 перемог у раундах. Після 12 раундів команди міняються сторонами; при рахунку 12:12 — овертайм.</p>
+      </article>
+    </div>
+    <div class="callout reveal">
+      <b>Чому це спорт?</b> Перемогу визначають не лише влучність, а й командна комунікація, тактика, керування економікою та психологічна стійкість. Професійні команди тренуються щодня, мають тренерів, аналітиків і психологів.
+    </div>
+  </div>
+</section>
+
+<!-- ===== HISTORY ===== -->
+<section class="section section--alt" id="history">
+  <div class="container">
+    <h2 class="section__title"><span>02</span> Історія серії</h2>
+    <ol class="timeline">
+      <li class="reveal"><time>1999</time><h3>Народження</h3><p>Мінь Ле та Джесс Кліфф випускають Counter-Strike як модифікацію до Half-Life.</p></li>
+      <li class="reveal"><time>2003</time><h3>Версія 1.6</h3><p>Легендарна версія, на якій виросло перше покоління кіберспортсменів.</p></li>
+      <li class="reveal"><time>2004</time><h3>Counter-Strike: Source</h3><p>Перехід на новий рушій Source з реалістичною фізикою.</p></li>
+      <li class="reveal"><time>2010</time><h3>Тріумф NAVI</h3><p>Українська Natus Vincere виграє IEM, ESWC і WCG за один рік.</p></li>
+      <li class="reveal"><time>2012</time><h3>CS: Global Offensive</h3><p>Нова частина, з якою сформувалася сучасна система турнірів-мейджорів.</p></li>
+      <li class="reveal"><time>2021</time><h3>NAVI — чемпіони Major</h3><p>Перемога на PGL Major Stockholm; s1mple — найцінніший гравець турніру.</p></li>
+      <li class="reveal"><time>2023</time><h3>Counter-Strike 2</h3><p>Вихід CS2 на Source 2: оновлена графіка, димові гранати, що реагують на постріли, формат MR12.</p></li>
+      <li class="reveal"><time>2024</time><h3>Другий Major</h3><p>NAVI вигрують PGL Major Copenhagen — перший Major в історії CS2.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== ROLES ===== -->
+<section class="section" id="roles">
+  <div class="container">
+    <h2 class="section__title"><span>03</span> Ролі в команді</h2>
+    <p class="section__lead">У професійній команді кожен із п’яти гравців має свою спеціалізацію. Наведіть курсор (або торкніться) на картку, щоб дізнатися більше.</p>
+    <div class="roles">
+      <div class="role reveal" tabindex="0">
+        <div class="role__inner">
+          <div class="role__front"><span class="role__ico"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polygon fill="currentColor" stroke="none" points="24,4 30,17 44,18 33,28 37,42 24,34 11,42 15,28 4,18 18,17"/></svg></span><h3>Капітан (IGL)</h3><p>Мозок команди</p></div>
+          <div class="role__back"><p>In-game leader обирає тактику на раунд, читає суперника та керує економікою команди. Ключова навичка — лідерство й швидкі рішення.</p></div>
+        </div>
+      </div>
+      <div class="role reveal" tabindex="0">
+        <div class="role__inner">
+          <div class="role__front"><span class="role__ico"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="13"/><path d="M24 3v12M24 33v12M3 24h12M33 24h12"/></svg></span><h3>Снайпер</h3><p>Гравець з AWP</p></div>
+          <div class="role__back"><p>Контролює довгі лінії та робить перше вбивство однією кулею. Гвинтівка AWP дорога ($4750), тому кожна помилка снайпера коштує команді грошей.</p></div>
+        </div>
+      </div>
+      <div class="role reveal" tabindex="0">
+        <div class="role__inner">
+          <div class="role__front"><span class="role__ico"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24h28M24 13l11 11-11 11M42 10v28"/></svg></span><h3>Ентрі-фрагер</h3><p>Перший на точці</p></div>
+          <div class="role__back"><p>Першим заходить на точку та відкриває простір для команди. Потрібні реакція, сміливість і бездоганна стрільба.</p></div>
+        </div>
+      </div>
+      <div class="role reveal" tabindex="0">
+        <div class="role__inner">
+          <div class="role__front"><span class="role__ico"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/></svg></span><h3>Сапорт</h3><p>Опора команди</p></div>
+          <div class="role__back"><p>Кидає димові гранати, флешки й молотови, допомагає партнерам зайти на точку та часто жертвує власною статистикою заради перемоги.</p></div>
+        </div>
+      </div>
+      <div class="role reveal" tabindex="0">
+        <div class="role__inner">
+          <div class="role__front"><span class="role__ico"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 24s8-13 21-13 21 13 21 13-8 13-21 13S3 24 3 24z"/><circle cx="24" cy="24" r="5" fill="currentColor"/></svg></span><h3>Люркер</h3><p>Гра з флангу</p></div>
+          <div class="role__back"><p>Діє окремо від команди, збирає інформацію та б’є в спину суперникам, коли ті переходять на іншу точку.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ECONOMY ===== -->
+<section class="section section--alt" id="economy">
+  <div class="container">
+    <h2 class="section__title"><span>04</span> Економіка раунду</h2>
+    <p class="section__lead">Гроші в CS2 — окрема стратегія. На старті половини кожен має $800, максимум — $16 000. Перемога в раунді приносить $3250, а за програш команда отримує зростаючий бонус.</p>
+
+    <div class="econ">
+      <div class="panel reveal">
+        <h3>Бонус за програш поспіль</h3>
+        <div class="chart" id="lossChart" role="img" aria-label="Діаграма: 1 програш — 1400, 2 — 1900, 3 — 2400, 4 — 2900, 5 і більше — 3400 доларів">
+          <div class="chart__bar" style="--h:41%"><span>$1400</span><em>1</em></div>
+          <div class="chart__bar" style="--h:56%"><span>$1900</span><em>2</em></div>
+          <div class="chart__bar" style="--h:71%"><span>$2400</span><em>3</em></div>
+          <div class="chart__bar" style="--h:85%"><span>$2900</span><em>4</em></div>
+          <div class="chart__bar chart__bar--max" style="--h:100%"><span>$3400</span><em>5+</em></div>
+        </div>
+        <p class="muted">Програних раундів поспіль. Тому навіть після поразок команда може зібрати гроші на повну закупівлю.</p>
+      </div>
+
+      <div class="panel reveal">
+        <h3>Калькулятор закупівлі</h3>
+        <label class="field">Ваш бюджет: <b id="budgetOut">$4000</b>
+          <input type="range" id="budget" min="800" max="16000" step="50" value="4000">
+        </label>
+        <div class="shop" id="shop">
+          <label><input type="checkbox" data-price="2700"> AK-47 <i>$2700</i></label>
+          <label><input type="checkbox" data-price="3100"> M4A4 <i>$3100</i></label>
+          <label><input type="checkbox" data-price="2900"> M4A1-S <i>$2900</i></label>
+          <label><input type="checkbox" data-price="4750"> AWP <i>$4750</i></label>
+          <label><input type="checkbox" data-price="700"> Desert Eagle <i>$700</i></label>
+          <label><input type="checkbox" data-price="1000"> Бронежилет + шолом <i>$1000</i></label>
+          <label><input type="checkbox" data-price="400"> Набір сапера <i>$400</i></label>
+          <label><input type="checkbox" data-price="300"> Димова граната <i>$300</i></label>
+          <label><input type="checkbox" data-price="200"> Світлошумова граната <i>$200</i></label>
+        </div>
+        <div class="total" id="total">Витрачено: <b>$0</b> · Залишок: <b>$4000</b></div>
+      </div>
+    </div>
+
+    <div class="table-wrap reveal">
+      <table class="table">
+        <caption>Типи раундів за економікою</caption>
+        <thead><tr><th>Тип раунду</th><th>Що купують</th><th>Коли грають</th></tr></thead>
+        <tbody>
+          <tr><td>Пістолетний</td><td>Пістолет, броня або гранати на $800</td><td>Перший раунд кожної половини</td></tr>
+          <tr><td>Еко</td><td>Майже нічого — гроші заощаджують</td><td>Після програшу, коли бюджету не вистачає</td></tr>
+          <tr><td>Форс-бай</td><td>Усе, на що вистачає грошей</td><td>Важливий раунд, ризик заради шансу</td></tr>
+          <tr><td>Повна закупівля</td><td>Гвинтівки, броня, повний набір гранат</td><td>Коли в усієї команди достатньо грошей</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== UKRAINE ===== -->
+<section class="section" id="ukraine">
+  <div class="container">
+    <h2 class="section__title"><span>05</span> Україна на світовій сцені</h2>
+    <p class="section__lead">Українська організація Natus Vincere (NAVI), заснована 2009 року, — одна з найтитулованіших команд в історії Counter-Strike.</p>
+    <div class="cards cards--3">
+      <article class="card card--ua reveal">
+        <h3>NAVI</h3>
+        <ul class="list">
+          <li>2010 — IEM, ESWC і WCG в одному сезоні (CS 1.6)</li>
+          <li>2021 — PGL Major Stockholm</li>
+          <li>2024 — PGL Major Copenhagen, перший Major CS2</li>
+        </ul>
+        <a class="link" href="https://liquipedia.net/counterstrike/Natus_Vincere" target="_blank" rel="noopener">Профіль на Liquipedia ↗</a>
+      </article>
+      <article class="card card--ua reveal">
+        <h3>s1mple</h3>
+        <ul class="list">
+          <li>Олександр Костильов, Україна</li>
+          <li>Найкращий гравець світу за версією HLTV у 2018, 2021 та 2022 роках</li>
+          <li>MVP PGL Major Stockholm 2021</li>
+        </ul>
+        <a class="link" href="https://liquipedia.net/counterstrike/S1mple" target="_blank" rel="noopener">Профіль на Liquipedia ↗</a>
+      </article>
+      <article class="card card--ua reveal">
+        <h3>b1t</h3>
+        <ul class="list">
+          <li>Валерій Ваховський, Україна</li>
+          <li>Єдиний гравець, що виграв обидва Major-и разом з NAVI — у 2021 та 2024</li>
+          <li>Вихованець академії NAVI Junior</li>
+        </ul>
+        <a class="link" href="https://liquipedia.net/counterstrike/B1t" target="_blank" rel="noopener">Профіль на Liquipedia ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== START ===== -->
+<section class="section section--alt" id="start">
+  <div class="container">
+    <h2 class="section__title"><span>06</span> Як почати: 6 кроків</h2>
+    <div class="steps">
+      <div class="step reveal"><b>1</b><h3>Налаштуй гру</h3><p>Зручна чутливість миші, стабільні FPS, прицільна сітка, яку добре видно.</p></div>
+      <div class="step reveal"><b>2</b><h3>Розминка щодня</h3><p>10–15 хвилин режиму Deathmatch перед іграми тренують стрільбу краще за години хаотичних матчів.</p></div>
+      <div class="step reveal"><b>3</b><h3>Вивчи 1–2 карти</h3><p>Почни з Mirage або Dust II: назви позицій, основні гранати, шляхи ротацій.</p></div>
+      <div class="step reveal"><b>4</b><h3>Грай з командою</h3><p>Знайди постійних партнерів, використовуй голосовий зв’язок і чіткі короткі команди.</p></div>
+      <div class="step reveal"><b>5</b><h3>Аналізуй демо</h3><p>Переглядай власні записи матчів і вчися на помилках, а також дивись ігри професіоналів.</p></div>
+      <div class="step reveal"><b>6</b><h3>Бережи баланс</h3><p>Перерви, сон, навчання та спорт. Кіберспорт — це марафон, а не спринт.</p></div>
+    </div>
+    <div class="checklist reveal">
+      <h3>Мій чек-лист новачка <small id="checkCount">0 / 5</small></h3>
+      <label><input type="checkbox" class="chk"> Налаштував чутливість і прицілювання</label>
+      <label><input type="checkbox" class="chk"> Знаю назви позицій на одній карті</label>
+      <label><input type="checkbox" class="chk"> Вивчив 3 димові гранати</label>
+      <label><input type="checkbox" class="chk"> Зіграв 10 матчів у Deathmatch</label>
+      <label><input type="checkbox" class="chk"> Переглянув одне власне демо</label>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUIZ ===== -->
+<section class="section" id="quiz">
+  <div class="container">
+    <h2 class="section__title"><span>07</span> Квіз: чи готовий ти до клатчу?</h2>
+    <div class="quiz panel" id="quizBox">
+      <div class="quiz__head"><span id="qNum">Питання 1 з 6</span><span id="qScore">Бали: 0</span></div>
+      <h3 class="quiz__q" id="qText"></h3>
+      <div class="quiz__answers" id="qAnswers"></div>
+      <p class="quiz__fb" id="qFeedback" aria-live="polite"></p>
+      <button class="btn btn--primary" id="qNext" disabled>Далі</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEDIA ===== -->
+<section class="section section--alt" id="media">
+  <div class="container">
+    <h2 class="section__title"><span>08</span> Медіа проєкту</h2>
+    <div class="media">
+      <figure class="panel reveal">
+        <video controls preload="metadata" poster="img/video_poster.png">
+          <source src="media/clutch_promo.mp4" type="video/mp4">
+          Ваш браузер не підтримує відео. <a href="media/clutch_promo.mp4">Завантажити ролик</a>.
+        </video>
+        <figcaption>Промо-ролик проєкту CLUTCH.UA (власна анімація та музика)</figcaption>
+      </figure>
+      <figure class="panel reveal">
+        <a href="img/infographic.png" class="zoom" id="infoLink"><img src="img/infographic.png" alt="Інфографіка «CS2 у цифрах»" loading="lazy"></a>
+        <figcaption>Інфографіка «CS2 у цифрах» — натисніть, щоб збільшити</figcaption>
+      </figure>
+    </div>
+    <div class="downloads reveal">
+      <a class="btn btn--ghost" href="media/CLUTCH_UA_presentation.pdf" target="_blank" rel="noopener">Презентація (PDF)</a>
+      <a class="btn btn--ghost" href="img/infographic.png" download>Завантажити інфографіку</a>
+      <a class="btn btn--ghost" href="img/banner.png" download>Завантажити банер</a>
+      <a class="btn btn--ghost" href="media/clutch_promo.mp4" download>Завантажити відео</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT PROJECT ===== -->
+<section class="section" id="project">
+  <div class="container">
+    <h2 class="section__title"><span>09</span> Про проєкт</h2>
+    <div class="cards cards--2">
+      <article class="card reveal">
+        <h3>Мета</h3>
+        <p>Показати кіберспорт CS2 як повноцінну дисципліну, де важать тактика, командна робота та стратегія, і дати новачкам зрозумілий план першого кроку.</p>
+        <p class="muted">Автор: Охріменко, група 301-пТК</p>
+      </article>
+      <article class="card reveal">
+        <h3>Інструменти</h3>
+        <ul class="list">
+          <li>HTML5, CSS3, JavaScript — сайт</li>
+          <li>SVG (векторна графіка) — логотип, банер, інфографіка</li>
+          <li>Microsoft PowerPoint — презентація та відеоролик</li>
+          <li>Claude (Anthropic) — ШІ-асистент: структура, чернетки текстів, код</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOURCES ===== -->
+<section class="section section--alt" id="sources">
+  <div class="container">
+    <h2 class="section__title"><span>10</span> Джерела</h2>
+    <ol class="sources">
+      <li><a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener">Counter-Strike 2 — офіційний сайт гри (Valve)</a></li>
+      <li><a href="https://liquipedia.net/counterstrike/Counter-Strike_2" target="_blank" rel="noopener">Liquipedia: Counter-Strike 2</a></li>
+      <li><a href="https://liquipedia.net/counterstrike/Majors" target="_blank" rel="noopener">Liquipedia: список турнірів Major</a></li>
+      <li><a href="https://www.hltv.org/" target="_blank" rel="noopener">HLTV.org — новини, статистика, рейтинги гравців</a></li>
+      <li><a href="https://steamdb.info/app/730/charts/" target="_blank" rel="noopener">SteamDB — статистика онлайну CS2</a></li>
+      <li><a href="https://navi.gg/" target="_blank" rel="noopener">Natus Vincere — офіційний сайт</a></li>
+    </ol>
+    <p class="muted">Усі зображення на сайті (логотип, банер, інфографіка, іконки) створені автором у форматі SVG. Назви Counter-Strike і CS2 належать Valve Corporation та вжиті лише в описовому навчальному контексті.</p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="logo"><img src="img/logo.png" alt="" width="32" height="32"><span>CLUTCH<b>.UA</b></span></a>
+    <p>© 2026 Охріменко · Індивідуальний цифровий проєкт «Від ідеї до реалізації»</p>
+    <a href="#top" class="link">Нагору ↑</a>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Нагору">↑</button>
+<div class="lightbox" id="lightbox" hidden><img src="img/infographic.png" alt="Інфографіка «CS2 у цифрах»"><button aria-label="Закрити">×</button></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
